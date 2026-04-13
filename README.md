@@ -3,6 +3,12 @@
 This repository contains the PCB design files and documentation for a custom STM32F4-based board featuring integrated IMU, BMP, USB, and SWD circuitry. 
 The design uses the STM32F411CEU6 microcontroller, with pinouts configured in **STM32CubeIDE** and PCB layout completed in **Altium Designer**.  
 
+<p align="center">
+  <img src="https://github.com/OceanBhatnagar/STM32F4_PCB_DESIGN/blob/main/3D%20VIEW(FRONT).png?raw=true" alt="STM32F4 PCB 3D Front View" width="800">
+  <br>
+  <strong>3D PCB Visualization (Front View)</strong>
+</p>
+
 ## Features  
 - **Microcontroller**: STM32F411CEU6  
 - **Integrated Sensors**:  
