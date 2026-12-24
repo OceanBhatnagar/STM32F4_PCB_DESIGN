@@ -1,518 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1920" viewBox="0 0 1480 1920">
-<defs>
-  <pattern id="hatch" width="16" height="16" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
-    <line x1="0" y1="0" x2="0" y2="16" stroke="#BCE0EC" stroke-width="5" stroke-opacity="0.45"/>
-  </pattern>
-  <clipPath id="midBandClip">
-    <rect x="44" y="698" width="1392" height="712" rx="18"/>
-  </clipPath>
-  <linearGradient id="softBg" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#FFFFFF"/>
-    <stop offset="100%" stop-color="#FAFBFD"/>
-  </linearGradient>
-</defs>
-
-<rect width="1480" height="1920" fill="url(#softBg)"/>
-<text x="46" y="66" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="39.0" font-weight="800" fill="#0F172A" letter-spacing="-0.4">STM32F4 PCB Design</text>
-<text x="1434" y="62" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18.0" font-weight="600" fill="#475569">System Architecture &amp; Engineering Stack</text>
-
-<rect x="46" y="90" width="30" height="17" rx="4" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="84" y="103.5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1E293B">Implemented / Core</text>
-<rect x="218" y="90" width="30" height="17" rx="4" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="256" y="103.5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1E293B">Supporting / Configured</text>
-<rect x="428" y="90" width="30" height="17" rx="4" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
-<text x="466" y="103.5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1E293B">Planned / Roadmap</text>
-<circle cx="617" cy="98.5" r="8.5" fill="none" stroke="#64748B" stroke-width="1.4"/>
-<text x="617" y="103" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#475569">i</text>
-<text x="633" y="103.5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" fill="#475569">Every implemented item maps directly to verified source files, configs &amp; schematics in this repo</text>
-<rect x="44" y="130" width="1392" height="552" rx="18" fill="#EFF6F9" stroke="#0891A5" stroke-width="3.2"/>
-<text x="72" y="406" text-anchor="middle" transform="rotate(-90 72 406)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="4" fill="#0B7285">SOFTWARE</text>
-<text x="108.0" y="174.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A">Design Deliverables</text>
-<rect x="108.0" y="191.8" width="112.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="108.0" y="190.0" width="112.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="164.0" y="202.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">SCHEMATIC.pdf</text>
-<text x="164.0" y="217.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">(10/19/2024)</text>
-<rect x="228.0" y="191.8" width="112.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="228.0" y="190.0" width="112.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="284.0" y="202.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">BOM CSV</text>
-<text x="284.0" y="217.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">(37 Parts)</text>
-<rect x="108.0" y="237.8" width="112.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="108.0" y="236.0" width="112.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="164.0" y="248.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">3D &amp; Copper</text>
-<text x="164.0" y="263.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Renders</text>
-<rect x="228.0" y="237.8" width="112.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="228.0" y="236.0" width="112.0" height="36.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="284.0" y="248.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">CubeIDE</text>
-<text x="284.0" y="263.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Pinout PNG</text>
-<rect x="108" y="290" width="232" height="106" rx="10" fill="rgba(255,255,255,0.72)" stroke="#94A3B8" stroke-width="1.2"/>
-<text x="224" y="316" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0B7285">TARGET MCU &amp; PACKAGE</text>
-<text x="224" y="338" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">STM32F411CEU6</text>
-<text x="224" y="358" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#475569">ARM Cortex-M4 + FPU</text>
-<text x="224" y="378" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#475569">512 KB Flash · 128 KB RAM</text>
-<text x="370.0" y="174.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A">EDA &amp; PCB Design</text>
-<rect x="370.0" y="191.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="370.0" y="190.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="490.0" y="205.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Altium Designer</text>
-<text x="490.0" y="220.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">4-Layer PCB Layout</text>
-<rect x="370.0" y="242.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="370.0" y="241.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="490.0" y="256.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">STM32BMPSCHEMATIC</text>
-<text x="490.0" y="271.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Single-Sheet Design</text>
-<rect x="370.0" y="293.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="370.0" y="292.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="490.0" y="307.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Matched USB D+/D-</text>
-<text x="490.0" y="322.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Differential Routing</text>
-<rect x="370.0" y="344.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="370.0" y="343.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="490.0" y="358.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">UFQFPN48 EP Thermal</text>
-<text x="490.0" y="373.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Ground Via Grid</text>
-<rect x="370.0" y="395.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="370.0" y="394.0" width="240.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="490.0" y="409.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Net &amp; Designator</text>
-<text x="490.0" y="424.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Audit Checklist</text>
-<text x="640.0" y="174.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A">CubeIDE &amp; Bring-Up</text>
-<rect x="640.0" y="191.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="640.0" y="190.0" width="240.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="760.0" y="205.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">STM32CubeIDE</text>
-<text x="760.0" y="220.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">UFQFPN48 Pinout</text>
-<rect x="640.0" y="242.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="640.0" y="241.0" width="240.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="760.0" y="256.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">RCC HSE 24 MHz</text>
-<text x="760.0" y="271.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">48 MHz USB PLL</text>
-<rect x="640.0" y="293.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="640.0" y="292.0" width="240.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="760.0" y="307.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">SYS Trace Async SW</text>
-<text x="760.0" y="322.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">SWDIO + SWCLK + SWO</text>
-<rect x="640.0" y="344.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="640.0" y="343.0" width="240.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="760.0" y="358.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">USB_OTG_FS</text>
-<text x="760.0" y="373.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Device_Only Mode</text>
-<rect x="640.0" y="395.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="640.0" y="394.0" width="240.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="760.0" y="409.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">I2C1 &amp; I2C2</text>
-<text x="760.0" y="424.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Peripheral Config</text>
-<text x="910.0" y="174.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A">Documentation &amp; QA</text>
-<rect x="910.0" y="191.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="910.0" y="190.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1030.0" y="205.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Top &amp; Bottom</text>
-<text x="1030.0" y="220.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">3D PCB Visuals</text>
-<rect x="910.0" y="242.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="910.0" y="241.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1030.0" y="256.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Top/Bottom Copper</text>
-<text x="1030.0" y="271.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">&amp; Pour Preview</text>
-<rect x="910.0" y="293.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="910.0" y="292.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1030.0" y="307.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">13-Line BOM</text>
-<text x="1030.0" y="322.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Component Mapping</text>
-<rect x="910.0" y="344.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="910.0" y="343.0" width="240.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="1030.0" y="358.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">IMU VDD +5 vs +3V3</text>
-<text x="1030.0" y="373.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Pre-Fab Audit Note</text>
-<rect x="910.0" y="395.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="910.0" y="394.0" width="240.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="1030.0" y="409.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">R_GREEN? 2.2k/10k</text>
-<text x="1030.0" y="424.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">BOM Cross-Check</text>
-<text x="1182.0" y="174.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569" style="letter-spacing:0.8px;">PLANNED ROADMAP</text>
-<rect x="1182.0" y="191.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1182.0" y="190.0" width="224.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
-<text x="1294.0" y="205.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Native Altium Files</text>
-<text x="1294.0" y="220.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">.PrjPcb / .PcbDoc</text>
-<rect x="1182.0" y="243.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1182.0" y="242.0" width="224.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
-<text x="1294.0" y="257.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Native .SchDoc &amp;</text>
-<text x="1294.0" y="272.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">CubeIDE .ioc File</text>
-<rect x="1182.0" y="295.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1182.0" y="294.0" width="224.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
-<text x="1294.0" y="309.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Gerber &amp; Drill</text>
-<text x="1294.0" y="324.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Fab Outputs</text>
-<rect x="1182.0" y="347.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1182.0" y="346.0" width="224.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
-<text x="1294.0" y="361.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Pick-and-Place</text>
-<text x="1294.0" y="376.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">CPL Assembly File</text>
-<rect x="1182.0" y="399.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1182.0" y="398.0" width="224.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
-<text x="1294.0" y="413.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Rev 1.1: IMU VDD</text>
-<text x="1294.0" y="428.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">+5 -&gt; +3V3 Fix</text>
-<rect x="1182.0" y="451.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1182.0" y="450.0" width="224.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
-<text x="1294.0" y="465.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Rev 1.1: Annotate ?</text>
-<text x="1294.0" y="480.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Part Designators</text>
-<rect x="1182.0" y="503.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1182.0" y="502.0" width="224.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
-<text x="1294.0" y="517.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">HAL Firmware: IMU &amp;</text>
-<text x="1294.0" y="532.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">BMP USB CDC</text>
-<rect x="644" y="424" width="506" height="242" rx="14" fill="rgba(255,255,255,0.68)" stroke="#0891A5" stroke-width="1.8"/>
-<rect x="664.0" y="411.0" width="295.2" height="26" rx="13" fill="#EFF6F9" stroke="#0891A5" stroke-width="2.0"/>
-<text x="811.6" y="428.7" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0891A5">Board Bring-Up &amp; Verification Flow</text>
-<rect x="664.0" y="453.8" width="228.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="664.0" y="452.0" width="228.0" height="38.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="778.0" y="465.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">1. Audit Schematic</text>
-<text x="778.0" y="480.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">IMU VDD &amp; R_GREEN?</text>
-<rect x="902.0" y="453.8" width="228.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="902.0" y="452.0" width="228.0" height="38.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="1016.0" y="465.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">2. Config CubeIDE</text>
-<text x="1016.0" y="480.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">HSE 24MHz + USB PLL</text>
-<rect x="664.0" y="501.8" width="228.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="664.0" y="500.0" width="228.0" height="38.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="778.0" y="513.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">3. Enable I2C1/I2C2</text>
-<text x="778.0" y="528.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">&amp; PB8 IMU_INT EXTI</text>
-<rect x="902.0" y="501.8" width="228.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="902.0" y="500.0" width="228.0" height="38.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="1016.0" y="513.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">4. Enable USB OTG FS</text>
-<text x="1016.0" y="528.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA11 DM / PA12 DP</text>
-<rect x="664.0" y="549.8" width="228.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="664.0" y="548.0" width="228.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="778.0" y="561.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">5. Power Micro-USB</text>
-<text x="778.0" y="576.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">VBUS -&gt; AMS1117-3.3</text>
-<rect x="902.0" y="549.8" width="228.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="902.0" y="548.0" width="228.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1016.0" y="561.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">6. Flash &amp; Trace</text>
-<text x="1016.0" y="576.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">TC2030 ST-Link/J-Link</text>
-<rect x="664.0" y="607.8" width="466.0" height="40.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="664.0" y="606.0" width="466.0" height="40.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="897.0" y="628.2" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.4" font-weight="600" fill="#1F2937">Dual I2C Sensors + USB 2.0 FS + Zero-BOM TC2030 SWD</text>
-<rect x="44" y="698" width="1392" height="712" rx="18" fill="#FFF8E1"/>
-<rect x="44" y="698" width="1392" height="712" rx="18" fill="url(#hatch)" clip-path="url(#midBandClip)"/>
-<rect x="44" y="698" width="1392" height="712" rx="18" fill="none" stroke="#E0A520" stroke-width="3.2"/>
-<text x="72" y="1054" text-anchor="middle" transform="rotate(-90 72 1054)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="3.5" fill="#B7791F">SOFTWARE ∩ HARDWARE</text>
-<rect x="98" y="424" width="522" height="498" rx="14" fill="rgba(255,255,255,0.22)" stroke="#6B3FA0" stroke-width="2.6"/>
-<rect x="118.0" y="411.0" width="264.0" height="26" rx="13" fill="#EFF6F9" stroke="#6B3FA0" stroke-width="2.0"/>
-<text x="250.0" y="428.7" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#6B3FA0">Power Tree, Clock &amp; Reset Nets</text>
-<rect x="116.0" y="453.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="116.0" y="452.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="235.0" y="464.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Micro-USB VBUS</text>
-<text x="235.0" y="479.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">C_USB1 (10 nF)</text>
-<rect x="364.0" y="453.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="364.0" y="452.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="483.0" y="464.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">BLM15AG102SN1D</text>
-<text x="483.0" y="479.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">1k Ohm @ 100 MHz</text>
-<rect x="116.0" y="499.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="116.0" y="498.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="235.0" y="510.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">+5V Rail Filter</text>
-<text x="235.0" y="525.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">C_USB2 10n / C_USB3 100n</text>
-<rect x="364.0" y="499.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="364.0" y="498.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="483.0" y="510.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">AMS1117-3.3 LDO</text>
-<text x="483.0" y="525.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">1 A, 3.3 V + C_G? 100n</text>
-<rect x="116.0" y="545.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="116.0" y="544.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="235.0" y="556.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">24 MHz HSE Crystal</text>
-<text x="235.0" y="571.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">7M-24.000MAAE-T</text>
-<rect x="364.0" y="545.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="364.0" y="544.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="483.0" y="556.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">HSE Load &amp; Bias</text>
-<text x="483.0" y="571.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">C7/C8 18p + R_OSC? 10k</text>
-<rect x="116.0" y="591.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="116.0" y="590.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="235.0" y="602.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">NRST RC Network</text>
-<text x="235.0" y="617.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">R? 10k + C_NRST 100n</text>
-<rect x="364.0" y="591.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="364.0" y="590.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="483.0" y="602.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">BOOT0 &amp; VCAP1</text>
-<text x="483.0" y="617.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">10k PD + 2.2 uF Cap</text>
-<rect x="116.0" y="637.8" width="486.0" height="32.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="116.0" y="636.0" width="486.0" height="32.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="359.0" y="654.3" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#1F2937">Power Path: VBUS (5 V) -&gt; Ferrite Bead -&gt; AMS1117-3.3 -&gt; +3V3</text>
-<text x="122.0" y="758.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#5B21B6">On-Board Subsystems &amp; Indicators</text>
-<rect x="118.0" y="771.8" width="234.0" height="40.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="118.0" y="770.0" width="234.0" height="40.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="235.0" y="784.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">MPU-6050 IMU</text>
-<text x="235.0" y="799.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">3-Axis Gyro+Accel+DMP</text>
-<rect x="362.0" y="771.8" width="234.0" height="40.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="362.0" y="770.0" width="234.0" height="40.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="479.0" y="784.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">BMP280 Barometer</text>
-<text x="479.0" y="799.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Abs. Pressure Sensor</text>
-<rect x="118.0" y="819.8" width="234.0" height="40.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="118.0" y="818.0" width="234.0" height="40.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="235.0" y="832.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Micro-USB OTG FS</text>
-<text x="235.0" y="847.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Molex 473460001</text>
-<rect x="362.0" y="819.8" width="234.0" height="40.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="362.0" y="818.0" width="234.0" height="40.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="479.0" y="832.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">TC2030 Debug Pad</text>
-<text x="479.0" y="847.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">6-Pin Pogo SWD+SWO</text>
-<rect x="118.0" y="867.8" width="234.0" height="40.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="118.0" y="866.0" width="234.0" height="40.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="235.0" y="880.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Expansion Header</text>
-<text x="235.0" y="895.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">J? 22-27-2061 (6-Pin)</text>
-<rect x="362.0" y="867.8" width="234.0" height="40.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="362.0" y="866.0" width="234.0" height="40.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="479.0" y="880.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Status Indicators</text>
-<text x="479.0" y="895.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Power Green + PB13 Red</text>
-<rect x="98" y="724" width="522" height="660" rx="14" fill="none" stroke="#C0392B" stroke-width="2.6"/>
-<rect x="118.0" y="711.0" width="310.8" height="26" rx="13" fill="#FFF8E1" stroke="#C0392B" stroke-width="2.0"/>
-<text x="273.4" y="728.7" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#C0392B">STM32F411CEU6 · UFQFPN48 (Pin 49 EP)</text>
-<text x="122.0" y="950.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#7F1D1D">Verified Pin Mapping &amp; MCU Resources</text>
-<rect x="118.0" y="969.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="118.0" y="968.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="235.0" y="981.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PH0 / PH1 (5, 6)</text>
-<text x="235.0" y="996.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">OSC_IN / OSC_OUT</text>
-<rect x="362.0" y="969.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="362.0" y="968.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="479.0" y="981.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">NRST (7) · BOOT0 (44)</text>
-<text x="479.0" y="996.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Reset &amp; Flash Boot</text>
-<rect x="118.0" y="1017.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="118.0" y="1016.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="235.0" y="1029.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PB6 / PB7 (42, 43)</text>
-<text x="235.0" y="1044.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">I2C1_SCL / I2C1_SDA</text>
-<rect x="362.0" y="1017.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="362.0" y="1016.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="479.0" y="1029.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PB8 (45) · IMU_INT</text>
-<text x="479.0" y="1044.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">MPU-6050 Pin 12 EXTI</text>
-<rect x="118.0" y="1065.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="118.0" y="1064.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="235.0" y="1077.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PB10 / PB9 (21, 46)</text>
-<text x="235.0" y="1092.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">I2C2_SCL / I2C2_SDA</text>
-<rect x="362.0" y="1065.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="362.0" y="1064.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="479.0" y="1077.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA11 / PA12 (32, 33)</text>
-<text x="479.0" y="1092.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">USB_OTG_FS DM / DP</text>
-<rect x="118.0" y="1113.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="118.0" y="1112.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="235.0" y="1125.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA13 / PA14 (34, 37)</text>
-<text x="235.0" y="1140.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">SWDIO / SWCLK</text>
-<rect x="362.0" y="1113.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="362.0" y="1112.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="479.0" y="1125.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PB3 (39) · SWO</text>
-<text x="479.0" y="1140.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">SYS_JTDO-SWO Trace</text>
-<rect x="118.0" y="1161.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="118.0" y="1160.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="235.0" y="1173.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA4-PA7 (14-17)</text>
-<text x="235.0" y="1188.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIO / ADC / SPI1</text>
-<rect x="362.0" y="1161.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="362.0" y="1160.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="479.0" y="1173.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PB13 (26) · User LED</text>
-<text x="479.0" y="1188.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">HSMS-C190 + 10k R_LED?</text>
-<rect x="118.0" y="1209.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="118.0" y="1208.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="235.0" y="1221.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">VCAP1 (22) · C_VCAP</text>
-<text x="235.0" y="1236.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">2.2 uF Core Cap</text>
-<rect x="362.0" y="1209.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="362.0" y="1208.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="479.0" y="1221.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">VBAT (1) · VREF+ (9)</text>
-<text x="479.0" y="1236.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">+3V3 Supply &amp; Ref</text>
-<rect x="118.0" y="1257.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="118.0" y="1256.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="235.0" y="1269.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">VDD (24, 36, 48)</text>
-<text x="235.0" y="1284.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">5x 100n + 2.2u Decouple</text>
-<rect x="362.0" y="1257.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="362.0" y="1256.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="479.0" y="1269.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">VSS (23,35,47) · VSSA</text>
-<text x="479.0" y="1284.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Ground &amp; Pin 49 EP</text>
-<rect x="118.0" y="1305.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="118.0" y="1304.0" width="234.0" height="38.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="235.0" y="1317.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">512 KB Flash</text>
-<text x="235.0" y="1332.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">128 KB SRAM · FPU</text>
-<rect x="362.0" y="1305.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="362.0" y="1304.0" width="234.0" height="38.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="479.0" y="1317.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">36 I/O Capability</text>
-<text x="479.0" y="1332.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">48-Pin UFQFPN</text>
-<rect x="644" y="724" width="510" height="660" rx="14" fill="rgba(255,255,255,0.45)" stroke="#334155" stroke-width="2.6"/>
-<rect x="664.0" y="711.0" width="256.2" height="26" rx="13" fill="#FFF8E1" stroke="#334155" stroke-width="2.0"/>
-<text x="792.1" y="728.7" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#334155">Buses, Connectors &amp; Strapping</text>
-<text x="666.0" y="764.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">I2C1 &amp; I2C2 Sensor Buses</text>
-<rect x="664.0" y="781.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="664.0" y="780.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="776.0" y="795.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">I2C1: PB6/PB7</text>
-<text x="776.0" y="810.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">10k PU R_SCL2/R_SDA?</text>
-<rect x="664.0" y="833.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="664.0" y="832.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="776.0" y="847.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">IMU_INTERRUPT</text>
-<text x="776.0" y="862.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PB8 &lt;- MPU-6050 Pin 12</text>
-<rect x="664.0" y="885.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="664.0" y="884.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="776.0" y="899.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">I2C2: PB10/PB9</text>
-<text x="776.0" y="914.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">10k PU R_SCL?/R_SDA2</text>
-<rect x="664.0" y="937.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="664.0" y="936.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="776.0" y="951.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">MPU-6050 Strapping</text>
-<text x="776.0" y="966.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">AD0/FSYNC/CLKIN = GND</text>
-<rect x="664.0" y="989.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="664.0" y="988.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="776.0" y="1003.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">BMP280 I2C Strap</text>
-<text x="776.0" y="1018.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">CS=+3V3, SDO=GND</text>
-<rect x="664.0" y="1041.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="664.0" y="1040.0" width="224.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="776.0" y="1055.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">IMU Aux I2C</text>
-<text x="776.0" y="1070.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">AUX_DA/CL Unconnected</text>
-<text x="666.0" y="1094.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">USB &amp; Debug Signals</text>
-<rect x="664.0" y="1111.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="664.0" y="1110.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="776.0" y="1125.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">USB_D_N / USB_D_P</text>
-<text x="776.0" y="1140.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA11/PA12 -&gt; Micro-USB</text>
-<rect x="664.0" y="1163.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="664.0" y="1162.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="776.0" y="1177.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">TC2030 Pin 1 &amp; 5</text>
-<text x="776.0" y="1192.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">+3V3 VCC &amp; GND</text>
-<rect x="664.0" y="1215.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="664.0" y="1214.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="776.0" y="1229.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">TC2030 Pin 2 &amp; 4</text>
-<text x="776.0" y="1244.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">SWDIO (PA13) / SWCLK</text>
-<rect x="664.0" y="1267.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="664.0" y="1266.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="776.0" y="1281.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">TC2030 Pin 3 &amp; 6</text>
-<text x="776.0" y="1296.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">NRST (7) &amp; SWO (PB3)</text>
-<text x="914.0" y="764.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Expansion Header (J?)</text>
-<rect x="912.0" y="781.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="912.0" y="780.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1024.0" y="795.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Molex 22-27-2061</text>
-<text x="1024.0" y="810.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">6-Pin 2.54 mm Header</text>
-<rect x="912.0" y="833.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="912.0" y="832.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1024.0" y="847.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Pin 1: +3V3 Rail</text>
-<text x="1024.0" y="862.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Pin 6: GND Return</text>
-<rect x="912.0" y="885.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="912.0" y="884.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1024.0" y="899.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Pin 2: PA4 (Pin 14)</text>
-<text x="1024.0" y="914.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Pin 3: PA5 (Pin 15)</text>
-<rect x="912.0" y="937.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="912.0" y="936.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1024.0" y="951.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Pin 4: PA6 (Pin 16)</text>
-<text x="1024.0" y="966.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Pin 5: PA7 (Pin 17)</text>
-<rect x="912.0" y="989.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="912.0" y="988.0" width="224.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="1024.0" y="1003.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Alt Functions</text>
-<text x="1024.0" y="1018.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIO / ADC / SPI1</text>
-<text x="914.0" y="1094.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Sensor Support &amp; Power Nets</text>
-<rect x="912.0" y="1111.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="912.0" y="1110.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1024.0" y="1125.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">IMU_REGOUT (Pin 10)</text>
-<text x="1024.0" y="1140.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">C_IMU1 0.1 uF to GND</text>
-<rect x="912.0" y="1163.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="912.0" y="1162.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1024.0" y="1177.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">IMU CPOUT (Pin 20)</text>
-<text x="1024.0" y="1192.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">C_IMU3 2.2 nF to GND</text>
-<rect x="912.0" y="1215.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="912.0" y="1214.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1024.0" y="1229.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">IMU VLOGIC (Pin 8)</text>
-<text x="1024.0" y="1244.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">+3V3 + C_IMU2 10 nF</text>
-<rect x="912.0" y="1267.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="912.0" y="1266.0" width="224.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
-<text x="1024.0" y="1281.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">IMU VDD (Pin 13)</text>
-<text x="1024.0" y="1296.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">C-IMU4 0.1u (+5 Audit)</text>
-<rect x="912.0" y="1319.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="912.0" y="1318.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1024.0" y="1333.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">BMP280 VDD / VDDIO</text>
-<text x="1024.0" y="1348.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Pins 8 &amp; 6 on +3V3</text>
-<text x="1182.0" y="742.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.4" font-weight="700" fill="#475569" style="letter-spacing:0.8px;">PCB &amp; SIGNAL SPECS</text>
-<rect x="1180.0" y="763.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1180.0" y="762.0" width="228.0" height="46.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1294.0" y="779.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">4-Layer Stackup</text>
-<text x="1294.0" y="794.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Top/Bot Copper Pours</text>
-<rect x="1180.0" y="821.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1180.0" y="820.0" width="228.0" height="46.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1294.0" y="837.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Short Matched USB</text>
-<text x="1294.0" y="852.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">D+/D- Trace Pair</text>
-<rect x="1180.0" y="879.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1180.0" y="878.0" width="228.0" height="46.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1294.0" y="895.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Dual I2C Isolation</text>
-<text x="1294.0" y="910.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">No IMU/BMP Contention</text>
-<rect x="1180.0" y="937.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1180.0" y="936.0" width="228.0" height="46.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1294.0" y="953.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Zero-BOM SWD</text>
-<text x="1294.0" y="968.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">TC2030 Footprint</text>
-<rect x="1180.0" y="995.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1180.0" y="994.0" width="228.0" height="46.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1294.0" y="1011.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">24 MHz HSE</text>
-<text x="1294.0" y="1026.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">±30 ppm, 12 pF, 50 Ohm</text>
-<rect x="1180.0" y="1053.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1180.0" y="1052.0" width="228.0" height="46.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1294.0" y="1069.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">10k 0603 ±1% Array</text>
-<text x="1294.0" y="1084.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">9 Resistors in BOM</text>
-<rect x="1180.0" y="1111.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1180.0" y="1110.0" width="228.0" height="46.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
-<text x="1294.0" y="1127.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">USB HAL CDC</text>
-<text x="1294.0" y="1142.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Telemetry Roadmap</text>
-<rect x="1180" y="1294" width="228" height="84" rx="10" fill="rgba(255,255,255,0.68)" stroke="#94A3B8" stroke-width="1.2"/>
-<text x="1294" y="1318" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#334155">BOM &amp; STACKUP</text>
-<text x="1294" y="1340" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#0F172A">13 Items · 37 Parts</text>
-<text x="1294" y="1360" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#475569">4-Layer · 16 Bypass Caps</text>
-<rect x="44" y="1434" width="1392" height="226" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.0"/>
-<text x="72" y="1547" text-anchor="middle" transform="rotate(-90 72 1547)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="4" fill="#64748B">HARDWARE</text>
-<text x="108.0" y="1476.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A">ICs, Sensors &amp; Connectors</text>
-<rect x="108.0" y="1495.8" width="210.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="108.0" y="1494.0" width="210.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="213.0" y="1509.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">STM32F411CEU6</text>
-<text x="213.0" y="1524.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">48-UFQFPN MCU</text>
-<rect x="328.0" y="1495.8" width="210.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="328.0" y="1494.0" width="210.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="433.0" y="1509.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">MPU-6050 (24-QFN)</text>
-<text x="433.0" y="1524.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">6-Axis IMU + DMP</text>
-<rect x="108.0" y="1547.8" width="210.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="108.0" y="1546.0" width="210.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="213.0" y="1561.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">BMP280</text>
-<text x="213.0" y="1576.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Barometric Sensor</text>
-<rect x="328.0" y="1547.8" width="210.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="328.0" y="1546.0" width="210.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="433.0" y="1561.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Molex 473460001</text>
-<text x="433.0" y="1576.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Micro-USB Type-B</text>
-<rect x="108.0" y="1599.8" width="210.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="108.0" y="1598.0" width="210.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="213.0" y="1613.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Molex 22-27-2061</text>
-<text x="213.0" y="1628.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">6-Pin 2.54 mm Header</text>
-<rect x="328.0" y="1599.8" width="210.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="328.0" y="1598.0" width="210.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="433.0" y="1613.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">TC2030 Pogo</text>
-<text x="433.0" y="1628.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">SWD+SWO Footprint</text>
-<text x="572.0" y="1476.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A">Power, Clock &amp; LEDs</text>
-<rect x="572.0" y="1495.8" width="252.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="572.0" y="1494.0" width="252.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="698.0" y="1509.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">AMS1117-3.3 (1 A) +</text>
-<text x="698.0" y="1524.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">BLM15AG102SN1D Bead</text>
-<rect x="572.0" y="1547.8" width="252.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="572.0" y="1546.0" width="252.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="698.0" y="1561.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">7M-24.000MAAE-T</text>
-<text x="698.0" y="1576.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">24 MHz HSE + 18 pF</text>
-<rect x="572.0" y="1599.8" width="252.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="572.0" y="1598.0" width="252.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="698.0" y="1613.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">HSMS-C190 Red LED +</text>
-<text x="698.0" y="1628.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GREEN_LED Power</text>
-<text x="858.0" y="1476.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A">Passive BOM &amp; Rev 1.1 Targets</text>
-<rect x="858.0" y="1495.8" width="269.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="858.0" y="1494.0" width="269.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="992.5" y="1509.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">2x 2.2 uF 16 V Caps</text>
-<text x="992.5" y="1524.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">C_VCAP &amp; C6</text>
-<rect x="1139.0" y="1495.8" width="269.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1139.0" y="1494.0" width="269.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1273.5" y="1509.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">16x Bypass/Load Caps</text>
-<text x="1273.5" y="1524.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">100n/18p/10nF/2.2nF</text>
-<rect x="858.0" y="1547.8" width="269.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="858.0" y="1546.0" width="269.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="992.5" y="1561.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">9x 10k 0603 ±1%</text>
-<text x="992.5" y="1576.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PU, PD, OSC &amp; LED</text>
-<rect x="1139.0" y="1547.8" width="269.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1139.0" y="1546.0" width="269.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
-<text x="1273.5" y="1561.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Fix IMU VDD Net</text>
-<text x="1273.5" y="1576.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">+5 -&gt; +3V3 (2.375-3.46V)</text>
-<rect x="858.0" y="1599.8" width="269.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="858.0" y="1598.0" width="269.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
-<text x="992.5" y="1613.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Re-annotate ? Suffix</text>
-<text x="992.5" y="1628.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">&amp; Verify R_GREEN?</text>
-<rect x="1139.0" y="1599.8" width="269.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="1139.0" y="1598.0" width="269.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
-<text x="1273.5" y="1613.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Export Gerbers, Drill</text>
-<text x="1273.5" y="1628.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">&amp; CPL Outputs</text>
-<rect x="44" y="1684" width="1392" height="146" rx="18" fill="#EFFAF4" stroke="#16A366" stroke-width="3.2"/>
-<text x="72" y="1757" text-anchor="middle" transform="rotate(-90 72 1757)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="3" fill="#0F7B4B">OUTCOMES</text>
-<rect x="108.0" y="1713.8" width="420.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="108.0" y="1712.0" width="420.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="318.0" y="1733.4" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.0" font-weight="600" fill="#1F2937">Compact 4-Layer STM32F411CEU6 Sensor Carrier Board</text>
-<rect x="546.0" y="1713.8" width="420.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="546.0" y="1712.0" width="420.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="756.0" y="1733.4" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.0" font-weight="600" fill="#1F2937">Dedicated I2C1 IMU &amp; I2C2 Barometer Bus Topology</text>
-<rect x="984.0" y="1713.8" width="420.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="984.0" y="1712.0" width="420.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1194.0" y="1733.4" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.0" font-weight="600" fill="#1F2937">USB 2.0 OTG FS + Filtered 3.3 V Power Tree</text>
-<rect x="108.0" y="1765.8" width="420.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="108.0" y="1764.0" width="420.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="318.0" y="1785.4" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.0" font-weight="600" fill="#1F2937">Zero-BOM Tag-Connect TC2030 SWD+SWO Debug</text>
-<rect x="546.0" y="1765.8" width="420.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="546.0" y="1764.0" width="420.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="756.0" y="1785.4" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.0" font-weight="600" fill="#1F2937">Complete Altium Schematic, BOM &amp; 3D/Copper Visuals</text>
-<rect x="984.0" y="1765.8" width="420.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
-<rect x="984.0" y="1764.0" width="420.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
-<text x="1194.0" y="1785.4" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.0" font-weight="600" fill="#1F2937">Actionable Pre-Fab Audit &amp; Rev 1.1 Firmware Path</text>
-<text x="46" y="1862" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Source: github.com/OceanBhatnagar/STM32F4_PCB_DESIGN</text>
-<text x="46" y="1884" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" fill="#475569">Creator: Ocean Bhatnagar · MCU: STM32F411CEU6 (UFQFPN48) · CAD: Altium Designer</text>
-<text x="1434" y="1862" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">MIT License · © 2026 Ocean Bhatnagar</text>
-<text x="1434" y="1884" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" fill="#64748B">Generated from verified schematic, BOM &amp; hardware docs</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="870" viewBox="0 0 1540 870">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#20252B"/></marker></defs>
+<rect x="0.0" y="0.0" width="1540.0" height="870.0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="28.0" y="43.0" font-family="Georgia, Times New Roman, serif" font-size="32.0" font-weight="bold" text-anchor="start" fill="#20252B">STM32F4 PCB DESIGN</text>
+<text x="28.0" y="76.0" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="start" fill="#4D5660">System architecture and interfaces</text>
+<rect x="28.0" y="119.0" width="463.3" height="582.0" fill="none" stroke="#343B43" stroke-width="1.7" stroke-dasharray="7 5"/>
+<text x="259.7" y="151.8" font-family="Georgia, Times New Roman, serif" font-size="23.0" font-weight="bold" text-anchor="middle" fill="#20252B">Power tree</text>
+<text x="41.0" y="321.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#424B54">Hardware</text>
+<rect x="42.0" y="330.0" width="213.7" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
+<text x="148.8" y="378.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">Ferrite bead</text>
+<rect x="263.7" y="330.0" width="213.7" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
+<text x="370.5" y="378.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">AMS1117-3.3 LDO</text>
+<rect x="42.0" y="420.0" width="213.7" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
+<text x="148.8" y="468.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">Power LED</text>
+<rect x="28.0" y="636.0" width="463.3" height="65.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.5"/>
+<text x="259.7" y="676.0" font-family="Georgia, Times New Roman, serif" font-size="22.0" font-weight="normal" text-anchor="middle" fill="#20252B">Micro-USB VBUS</text>
+<rect x="537.3" y="119.0" width="463.3" height="582.0" fill="none" stroke="#343B43" stroke-width="1.7" stroke-dasharray="7 5"/>
+<text x="769.0" y="151.8" font-family="Georgia, Times New Roman, serif" font-size="23.0" font-weight="bold" text-anchor="middle" fill="#20252B">MCU core</text>
+<text x="550.3" y="243.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#424B54">System</text>
+<rect x="551.3" y="252.0" width="213.7" height="82.0" fill="#ADC9F4" stroke="#737B83" stroke-width="1.4"/>
+<text x="658.2" y="300.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">3.3 V rail</text>
+<rect x="773.0" y="252.0" width="213.7" height="82.0" fill="#ADC9F4" stroke="#737B83" stroke-width="1.4"/>
+<text x="879.8" y="300.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">Clock / reset</text>
+<text x="550.3" y="399.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#424B54">Hardware</text>
+<rect x="551.3" y="408.0" width="213.7" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
+<text x="658.2" y="456.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">24 MHz HSE</text>
+<rect x="773.0" y="408.0" width="213.7" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
+<text x="879.8" y="456.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">Reset network</text>
+<rect x="551.3" y="498.0" width="213.7" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
+<text x="658.2" y="546.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">BOOT0 pull-down</text>
+<rect x="537.3" y="636.0" width="463.3" height="65.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.5"/>
+<text x="769.0" y="676.0" font-family="Georgia, Times New Roman, serif" font-size="22.0" font-weight="normal" text-anchor="middle" fill="#20252B">STM32F411CEU6</text>
+<rect x="1046.7" y="119.0" width="463.3" height="582.0" fill="none" stroke="#343B43" stroke-width="1.7" stroke-dasharray="7 5"/>
+<text x="1278.3" y="151.8" font-family="Georgia, Times New Roman, serif" font-size="23.0" font-weight="bold" text-anchor="middle" fill="#20252B">Board interfaces</text>
+<text x="1059.7" y="187.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#424B54">System</text>
+<rect x="1060.7" y="196.0" width="213.7" height="82.0" fill="#ADC9F4" stroke="#737B83" stroke-width="1.4"/>
+<text x="1167.5" y="244.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">I²C1 / I²C2</text>
+<rect x="1282.3" y="196.0" width="213.7" height="82.0" fill="#ADC9F4" stroke="#737B83" stroke-width="1.4"/>
+<text x="1389.2" y="244.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">USB OTG FS</text>
+<rect x="1060.7" y="286.0" width="213.7" height="82.0" fill="#ADC9F4" stroke="#737B83" stroke-width="1.4"/>
+<text x="1167.5" y="334.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">SWD / SWO</text>
+<text x="1059.7" y="419.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#424B54">Hardware</text>
+<rect x="1060.7" y="428.0" width="213.7" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
+<text x="1167.5" y="476.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">MPU6050</text>
+<rect x="1282.3" y="428.0" width="213.7" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
+<text x="1389.2" y="476.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">BMP280</text>
+<rect x="1060.7" y="518.0" width="213.7" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
+<text x="1167.5" y="566.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">Tag-Connect SWD</text>
+<rect x="1282.3" y="518.0" width="213.7" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
+<text x="1389.2" y="566.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">USB data</text>
+<rect x="1060.7" y="608.0" width="213.7" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
+<text x="1167.5" y="656.1" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="middle" fill="#20252B">GPIO header</text>
+<path d="M491.3 405 H537.3" fill="none" stroke="#20252B" stroke-width="2.3" marker-end="url(#arr)"/>
+<circle cx="514.3" cy="385.0" r="11" fill="white" stroke="#20252B" stroke-width="1.4"/>
+<text x="514.3" y="390.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#20252B">1</text>
+<path d="M1000.7 405 H1046.7" fill="none" stroke="#20252B" stroke-width="2.3" marker-end="url(#arr)"/>
+<circle cx="1023.7" cy="385.0" r="11" fill="white" stroke="#20252B" stroke-width="1.4"/>
+<text x="1023.7" y="390.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#20252B">2</text>
+<text x="28.0" y="735.0" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="bold" text-anchor="start" fill="#20252B">Connections</text>
+<circle cx="190.0" cy="729.0" r="11" fill="white" stroke="#20252B" stroke-width="1.4"/>
+<text x="190.0" y="734.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#20252B">1</text>
+<text x="209.0" y="735.0" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="start" fill="#20252B">3.3 V</text>
+<circle cx="837.0" cy="729.0" r="11" fill="white" stroke="#20252B" stroke-width="1.4"/>
+<text x="837.0" y="734.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#20252B">2</text>
+<text x="856.0" y="735.0" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="start" fill="#20252B">I²C / USB / SWD</text>
+<rect x="28.0" y="808.0" width="29.0" height="21.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
+<text x="68.0" y="826.0" font-family="Georgia, Times New Roman, serif" font-size="20.0" font-weight="normal" text-anchor="start" fill="#20252B">Hardware</text>
+<rect x="255.0" y="808.0" width="29.0" height="21.0" fill="#F8D0D2" stroke="#737B83" stroke-width="1.4"/>
+<text x="295.0" y="826.0" font-family="Georgia, Times New Roman, serif" font-size="20.0" font-weight="normal" text-anchor="start" fill="#20252B">Drivers</text>
+<rect x="482.0" y="808.0" width="29.0" height="21.0" fill="#ADC9F4" stroke="#737B83" stroke-width="1.4"/>
+<text x="522.0" y="826.0" font-family="Georgia, Times New Roman, serif" font-size="20.0" font-weight="normal" text-anchor="start" fill="#20252B">System</text>
+<rect x="709.0" y="808.0" width="29.0" height="21.0" fill="#B5E7B8" stroke="#737B83" stroke-width="1.4"/>
+<text x="749.0" y="826.0" font-family="Georgia, Times New Roman, serif" font-size="20.0" font-weight="normal" text-anchor="start" fill="#20252B">User apps</text>
+<text x="1510.0" y="826.0" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="end" fill="#4D5660">System architecture</text>
 </svg>
