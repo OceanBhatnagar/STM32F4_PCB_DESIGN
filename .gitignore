@@ -1,0 +1,35 @@
+# Altium Designer
+History/
+__Previews/
+Project Outputs for */
+*.SchDocPreview
+*.PcbDocPreview
+*.PrjPcbStructure
+*.LOG
+*.LDP
+*.REP
+*.nsx
+*.bak
+~$*
+
+# STM32CubeIDE / Embedded Builds
+Debug/
+Release/
+.metadata/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
